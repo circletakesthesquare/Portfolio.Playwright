@@ -1,0 +1,14 @@
+{
+  "name": "portfolio.playwright",
+  "version": "1.0.0",
+  "description": "A sample portfolio automation project built with Typescript and Playwright",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.3"
+  }
+}
